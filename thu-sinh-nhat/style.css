@@ -78,5 +78,10 @@ article p { margin: 0 0 1.25em; }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { animation: none !important; transition: none !important; }
   .waiting { opacity: 1; transform: none; }
+/* Căn đều phần thân thư và tái bút */
+#paragraphs p,
+#postscript {
+  text-align: justify;
+  text-align-last: left;
 }
 
