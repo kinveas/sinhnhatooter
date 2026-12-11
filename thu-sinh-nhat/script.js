@@ -19,6 +19,7 @@ const byId = id => document.getElementById(id);
 const reader = byId("reader");
 const cover = byId("cover");
 const audio = byId("music");
+audio.volume = 0.15;
 const sound = byId("sound");
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
 
